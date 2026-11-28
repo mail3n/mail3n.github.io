@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">Dragon Kisser artwork placeholder</title><desc id="desc">A moody red and charcoal landscape placeholder with a distant mountain silhouette.</desc>
+  <defs><linearGradient id="sky" x2=".8" y2="1"><stop stop-color="#171820"/><stop offset=".55" stop-color="#60363b"/><stop offset="1" stop-color="#ed805a"/></linearGradient><radialGradient id="sun"><stop stop-color="#ffd17e" stop-opacity=".9"/><stop offset="1" stop-color="#ff7959" stop-opacity="0"/></radialGradient></defs>
+  <path fill="url(#sky)" d="M0 0h1200v700H0z"/><circle cx="812" cy="307" r="278" fill="url(#sun)"/><circle cx="812" cy="307" r="94" fill="#ffc779" opacity=".72"/>
+  <path fill="#28252b" d="m0 435 146-110 102 54 154-180 106 113 108-54 173 157 122-118 121 80 168-117v440H0z"/><path fill="#191a20" d="m0 523 178-86 128 52 189-93 156 112 154-106 117 72 152-100 126 74v252H0z"/>
+  <path fill="#111216" d="M0 600q188-60 373-7t387-3q228-43 440 8v102H0z"/><path d="M0 596q229-70 453-5t423-3q170-31 324 3" fill="none" stroke="#ffb26c" stroke-opacity=".62" stroke-width="3"/>
+  <text x="46" y="644" fill="#f6d0ac" font-family="Arial,sans-serif" font-size="18" letter-spacing="5">PLACEHOLDER ARTWORK · REPLACE WITH YOUR IMAGE</text>
+</svg>

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101014">
+    <meta name="description" content="Mailen Cruz is a game environment artist creating story-rich spaces and worlds that feel lived in.">
+    <title>Mailen Cruz — Environment Artist</title>
+    <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="preloader" id="preloader" aria-label="Loading portfolio" role="status">
+      <div class="preloader-inner">
+        <div class="preloader-mark" aria-hidden="true">MC<span> / </span>WORLD BUILDING</div>
+        <div class="loader-orbit" aria-hidden="true"><span></span><span></span><span></span></div>
+        <p class="loader-label">Preparing the scene <span id="load-value">00</span><span class="percent">%</span></p>
+        <div class="loader-track" aria-hidden="true"><span id="loader-fill"></span></div>
+        <button class="enter-button" id="enter-button" type="button" hidden>Enter portfolio <span aria-hidden="true">↗</span></button>
+      </div>
+    </div>
+
+    <header class="site-header" id="top">
+      <a class="wordmark" href="#home" aria-label="Mailen Cruz home">MC<span> / </span>ENVIRONMENT ART</a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span></span><span></span></button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="#work">Selected work</a>
+        <a href="#archive">Archive</a>
+        <a href="#about">About</a>
+        <a href="#contact" class="nav-contact">Contact <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero panel" id="home" aria-labelledby="hero-title">
+        <div class="hero-backdrop" aria-hidden="true"><div class="hero-grid"></div><div class="hero-glow"></div><div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div><div class="hero-sigil">MC</div></div>
+        <div class="hero-content">
+          <p class="eyebrow"><span class="status-dot"></span> GAME ENVIRONMENT ARTIST <span class="eyebrow-line"></span> AVAILABLE FOR OPPORTUNITIES</p>
+          <h1 id="hero-title">WORLDS<br><span>WITH</span> <em>MEMORY.</em></h1>
+          <p class="hero-copy">I tell stories through spaces, leaving traces of life behind so you can step inside the narrative.</p>
+          <div class="hero-actions"><a class="button button-light" href="#work">Explore my work <span aria-hidden="true">↓</span></a><a class="text-link" href="https://www.artstation.com/mailencruz" target="_blank" rel="noreferrer">View ArtStation <span aria-hidden="true">↗</span></a></div>
+        </div>
+        <a class="hero-feature" href="https://store.steampowered.com/app/4681880/Dragon_Kisser/" target="_blank" rel="noreferrer" aria-label="Dragon Kisser, featured shipped game. View on Steam.">
+          <span class="feature-image"><img src="assets/images/dragon-kisser-cover.svg" alt="Placeholder artwork for Dragon Kisser; replace with a portfolio image you have permission to use."></span>
+          <span class="feature-label"><span class="feature-kicker">FEATURED PROJECT / SHIPPED GAME</span><strong>DRAGON KISSER</strong><span class="feature-cta">Explore project <b aria-hidden="true">↗</b></span></span>
+        </a>
+        <div class="hero-bottom"><span>PORTFOLIO / 2026</span><span>SCROLL TO EXPLORE <i aria-hidden="true">↓</i></span><span>UTAH · USA</span></div>
+      </section>
+
+      <section class="section work-section panel" id="work" aria-labelledby="work-title">
+        <div class="section-heading"><div><p class="eyebrow section-eyebrow">01 / SELECTED WORLDS</p><h2 id="work-title">MADE TO <em>BE LIVED IN.</em></h2></div><p class="section-intro">Environments, props, and visual experiments built to support the story beyond the frame.</p></div>
+        <div class="filter-row" aria-label="Filter projects">
+          <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All work <span>03</span></button>
+          <button class="filter-button" type="button" data-filter="environment" aria-pressed="false">Environments</button>
+          <button class="filter-button" type="button" data-filter="props" aria-pressed="false">Props</button>
+          <button class="filter-button" type="button" data-filter="shipped" aria-pressed="false">Shipped</button>
+        </div>
+        <div class="project-grid" id="project-grid" aria-live="polite"></div>
+        <div class="work-footnote"><span class="tiny-cross" aria-hidden="true">✳</span><p>Each space begins with a question: <em>who was here before you?</em></p><a href="#contact">Let's build something <span aria-hidden="true">↗</span></a></div>
+      </section>
+
+      <section class="section video-section panel" id="videos" aria-labelledby="video-title">
+        <div class="section-heading"><div><p class="eyebrow section-eyebrow">02 / IN MOTION</p><h2 id="video-title">A WORLD IS<br><em>NEVER STILL.</em></h2></div><p class="section-intro">Walkthroughs, process clips, and in-engine moments. Add video URLs in the project data file when they’re ready.</p></div>
+        <div class="video-feature" id="video-feature">
+          <div class="video-placeholder"><div class="video-noise"></div><span class="video-frame-label">VIDEO CHANNEL / 001</span><span class="play-symbol" aria-hidden="true">▶</span><span class="video-placeholder-title">THE WORLD<br>IN MOTION</span><span class="video-placeholder-note">Add a YouTube or Vimeo link in assets/data/projects.js</span></div>
+          <div class="video-caption"><div><span class="micro-label">FEATURED WALKTHROUGH</span><h3>From blockout to lived-in world</h3></div><p>Project video embeds appear here once a video URL is added to the project data.</p></div>
+        </div>
+        <div class="video-list" id="video-list" hidden></div>
+      </section>
+
+      <section class="archive-section panel" id="archive" aria-labelledby="archive-title">
+        <div class="archive-topline"><p class="eyebrow section-eyebrow">03 / FIELD NOTES</p><span>SMALL IDEAS. NEW DIRECTIONS.</span></div>
+        <div class="archive-heading"><h2 id="archive-title">THE<br><em>ARCHIVE.</em></h2><p>Studies, side quests, and things made just to see what happens. A growing shelf of experiments beyond the main projects.</p></div>
+        <div class="archive-grid" id="archive-grid"></div>
+        <div class="archive-footer"><span>MORE TO COME / CHECK BACK SOON</span><span>✳</span></div>
+      </section>
+
+      <section class="about-section panel" id="about" aria-labelledby="about-title">
+        <div class="about-visual" aria-hidden="true"><div class="about-visual-lines"></div><div class="about-coordinate">40°14' N<br>111°39' W</div><div class="about-big-mark">M<br>C<span>.</span></div><div class="about-caption">OBSERVE / COLLECT / BUILD</div></div>
+        <div class="about-copy"><p class="eyebrow section-eyebrow">04 / THE ARTIST</p><h2 id="about-title">I MAKE<br>ROOM FOR<br><em>STORIES.</em></h2><p class="about-description">I am here to tell stories through spaces and leave behind traces of life scattered around to help you immerse yourself inside narrative.</p><p class="about-description muted">I’m Mailen Cruz, a game environment artist who loves the details that make a place feel like it existed before the player arrived.</p><a class="button button-outline" href="assets/resume.pdf" download>Download resume <span aria-hidden="true">↓</span></a><p class="resume-note">PDF PLACEHOLDER — add your resume as <code>assets/resume.pdf</code>.</p></div>
+      </section>
+
+      <section class="contact-section panel" id="contact" aria-labelledby="contact-title">
+        <div class="contact-orbit" aria-hidden="true"></div><p class="eyebrow section-eyebrow">05 / OPEN CHANNEL</p><h2 id="contact-title">HAVE A WORLD<br>IN <em>MIND?</em></h2><p class="contact-copy">For opportunities, collaborations, or just to talk about the places games can take us.</p><a class="contact-email" href="mailto:mail3n.cruz@gmail.com">mail3n.cruz@gmail.com <span aria-hidden="true">↗</span></a>
+        <div class="contact-bottom"><div class="social-links"><a href="https://www.artstation.com/mailencruz" target="_blank" rel="noreferrer">ARTSTATION <span aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/mailen-cruz/" target="_blank" rel="noreferrer">LINKEDIN <span aria-hidden="true">↗</span></a></div><span>MAILEN CRUZ / ENVIRONMENT ART</span><a href="#top" class="back-top">BACK TO TOP ↑</a></div>
+      </section>
+    </main>
+
+    <dialog class="lightbox" id="lightbox" aria-label="Project image viewer"><button class="lightbox-close" type="button" aria-label="Close image viewer">×</button><button class="lightbox-prev" type="button" aria-label="Previous image">←</button><figure><img id="lightbox-image" src="" alt=""><figcaption id="lightbox-caption"></figcaption></figure><button class="lightbox-next" type="button" aria-label="Next image">→</button><span class="lightbox-count" id="lightbox-count"></span></dialog>
+    <footer class="site-footer"><span>© <span id="year"></span> MAILEN CRUZ</span><span>CRAFTED WITH INTENTION <b>✳</b></span><a href="#top">RETURN TO TOP ↑</a></footer>
+
+    <script src="assets/data/projects.js"></script>
+    <script src="assets/js/main.js" defer></script>
+  </body>
+</html>
